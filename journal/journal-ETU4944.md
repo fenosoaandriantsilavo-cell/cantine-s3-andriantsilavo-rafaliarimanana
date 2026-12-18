@@ -14,6 +14,9 @@ Une ligne par tâche (ou par correction importante).
 |---|---|---|---|---|
 | 2026-12-18 | Dépôt public créé, premier commit « Projet de départ » | aa67cac | Page d'accueil affichée | Raissa a cloné le dépôt et lancé la page : je vois la même liste de 10 réservations |
 | 2026-12-18 | T3 : R3 et R4 (`src/Disponibilite.php`) | d8fe56f | N1-15 à N1-24 | à compléter : relecture par A |
+| 2026-12-18 | T5 : R5, R6, R7 (`src/Prix.php`), enregistrement et message | 04d6ae9 | N2-01 à N2-09 | à compléter : relecture par A |
+| 2026-12-18 | T7 : jeux d'essai niveau 2, réponses aux questions niveau 2 (`NOTES.md`) | ba35f39 | N2-01 à N2-19 | à compléter : relecture par A |
+| 2026-12-18 | Bonus B1 : pas de chevauchement pour un même client | 5cafbf5 | B1-01 à B1-04 | à compléter : relecture par A |
 
 ## Difficultés rencontrées
 

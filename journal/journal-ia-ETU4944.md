@@ -9,7 +9,11 @@ Une ligne par demande. Le code du dépôt (`src/`, `public/index.php`) et les te
 
 | N° | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|
-| 1 | Claude | À partir de l'énoncé du TP : écrire R1 et R2 (validation des saisies et des dates) | Gardée telle quelle (code lu, conforme à l'énoncé) | N1-01 à N1-14 + `php -l` | 581b863 |
+| 1 | Claude | Comment contrôler le nom, les couverts, le menu et les dates du formulaire ? | Gardée telle quelle (code lu, conforme à l'énoncé) | N1-01 à N1-14 + `php -l` | 581b863 |
+| 2 | Claude | Comment refuser une réservation trop proche ou quand la cuisine est complète ? | Gardée telle quelle | N1-15 à N1-24 | d8fe56f |
+| 3 | Claude | Comment faire la route qui reçoit le formulaire, enregistre et affiche un message ? | Gardée telle quelle | N1-09, N1-17, ordre R1 avant R2 (saisie violant les deux) | fbeef31 |
+| 4 | Claude | Aide pour répondre aux questions du niveau 1 dans `NOTES.md` | Gardée telle quelle (à relire et reformuler par l'étudiant(e)) | Exemple de la question 3 testé (client vide + dates « abc » : R1 s'affiche seule) ; calcul de la question 2 refait (80 + 50 + 40 = 170) | e76a2bf |
+| 5 | Claude | Comment calculer le prix avec majoration, remise et arrondi, sans virgule ? | Gardée telle quelle | N2-01 à N2-09 ; arrondi vérifié sur 4 950, 5 000, 5 001 | 04d6ae9 |
 
 ## Bilan personnel
 
